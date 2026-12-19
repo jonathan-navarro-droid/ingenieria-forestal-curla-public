@@ -6,7 +6,7 @@ Sitio informativo basado en HTML5 para la Asociación de Ingeniería Forestal CU
 
 - Símbolo forestal original en `emblema-carrera.svg`, inspirado en árboles nativos, cuencas y raíces; favicon simplificado en `favicon.svg`.
 - Plan de estudios oficial en `assets/Plan-de-estudios-Forestal.pdf`.
-- Vista previa del flujograma en `assets/flujograma/plan-estudios-pagina-1.jpg`.
+- Flujograma de alta resolución en `assets/flujograma/flujograma-asociacion.svg`, con el PDF oficial disponible para descargar.
 - Fotografías locales en `assets/galeria/` y `assets/experiencias/`.
 - Información de la carrera basada en el [portal oficial de Ingeniería Forestal de CURLA](https://curla.unah.edu.hn/oferta-academica/ingenierias/ingenieria-forestal/).
 
