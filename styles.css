@@ -356,7 +356,7 @@ body {
   margin: 0 0 8px;
   color: #dbe3da;
 }
-.experience-grid { display: grid; grid-template-columns: 1.35fr 1fr .78fr; grid-auto-rows: 360px; gap: 18px; }
+.experience-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: clamp(260px, 27vw, 330px); gap: 18px; }
 .experience-card {
   position: relative;
   margin: 0;
@@ -387,21 +387,6 @@ body {
   text-transform: uppercase;
 }
 .experience-card h3 { margin: 5px 0 0; color: #fff; font-size: 1.35rem; letter-spacing: -.02em; }
-.forest-day-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  background: var(--gold);
-  color: var(--navy);
-  border-radius: 16px;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, .12);
-}
-.forest-day-card span { font-size: .76rem; font-weight: 900; text-transform: uppercase; }
-.forest-day-card strong { margin: 12px 0; font-family: Georgia, serif; font-size: 2.7rem; line-height: .95; }
-.forest-day-card p { margin: 0; font-size: .8rem; font-weight: 900; }
-
 .gallery { background: #fff; }
 .gallery-heading {
   display: flex;
@@ -579,8 +564,7 @@ body {
   .branch-card:last-child, .photo-grid article:last-child { grid-column: 1 / -1; }
   .curriculum-grid { grid-template-columns: 1fr; }
   .curriculum-figure img { max-height: 620px; }
-  .experience-grid { grid-template-columns: 1fr 1fr; }
-  .forest-day-card { grid-column: 1 / -1; }
+  .experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 300px; }
 }
 
 @media (max-width: 620px) {
