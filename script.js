@@ -2,15 +2,13 @@ const year = document.querySelector("#year");
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector("#menu-principal");
 const gallery = document.querySelector("#vista-galeria");
-const contactForm = document.querySelector("#formulario-contacto");
-const formStatus = document.querySelector("#estado-formulario");
 const shareButton = document.querySelector("#compartir-sitio");
 const shareStatus = document.querySelector("#estado-compartir");
 const imageViewer = document.querySelector("#visor-imagen");
 const enlargedImage = document.querySelector("#imagen-ampliada");
 const imageDescription = document.querySelector("#descripcion-imagen");
 
-document.title = "Ingeniería Forestal CURLA";
+document.title = "Asociación de Ingeniería Forestal CURLA";
 
 if (year) {
   year.textContent = new Date().getFullYear();
@@ -93,27 +91,13 @@ if (gallery && imageViewer && enlargedImage && imageDescription) {
   });
 }
 
-if (contactForm && formStatus) {
-  contactForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    if (!contactForm.checkValidity()) {
-      contactForm.reportValidity();
-      return;
-    }
-
-    formStatus.textContent = "Esta página no envía consultas. Usa el enlace al portal oficial de CURLA para contactar a la carrera.";
-    contactForm.reset();
-  });
-}
-
 if (shareButton && shareStatus) {
   shareButton.addEventListener("click", async () => {
     const shareUrl = window.location.href;
 
     const shareData = {
-      title: "Ingeniería Forestal CURLA",
-      text: "Sitio de Ingeniería Forestal CURLA",
+      title: "Asociación de Ingeniería Forestal CURLA",
+      text: "Sitio de la Asociación de Ingeniería Forestal CURLA",
       url: shareUrl
     };
 

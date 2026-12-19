@@ -471,48 +471,6 @@ body {
 .photo-grid div span { color: #d9e3a8; text-transform: uppercase; font-size: .72rem; font-weight: 900; letter-spacing: .12em; }
 .photo-grid div strong { color: #fff; font-size: 1.25rem; text-shadow: 0 1px 8px rgba(0, 0, 0, .2); }
 
-.contact {
-  background:
-    linear-gradient(rgba(29, 58, 52, 0.96), rgba(29, 58, 52, 0.96)),
-    url("assets/experiencias/bosque-hero.jpg") center / cover;
-}
-.contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 80px; }
-.kicker.light { color: var(--gold); }
-.contact h2 { max-width: 600px; margin: 0 0 18px; color: #fff; font-size: clamp(2.45rem, 4.5vw, 4rem); letter-spacing: -.035em; line-height: 1.06; }
-.contact-grid > div > p {
-  max-width: 520px;
-  color: #dbe3da;
-}
-.button-gold {
-  margin-top: 16px;
-  background: var(--gold);
-  color: var(--navy);
-}
-.button-gold:hover { background: #d4dfa3; }
-.contact-form {
-  display: grid;
-  gap: 10px;
-}
-.contact-form label { color: #edf1e7; font-size: .82rem; font-weight: 900; }
-.contact-form input,
-.contact-form textarea {
-  width: 100%;
-  margin-top: 7px;
-  border: 1px solid rgba(255,255,255,.18);
-  border-radius: 10px;
-  padding: 13px 14px;
-  color: #fff;
-  background: rgba(255, 255, 255, 0.09);
-}
-.contact-form input:focus,
-.contact-form textarea:focus {
-  border-color: var(--gold);
-  outline: 3px solid rgba(143, 165, 127, 0.18);
-}
-.contact-form .button { width: fit-content; margin-top: 8px; }
-.contact-form .status { color: #dbe3da; }
-.form-note { color: #dbe3da; }
-
 .footer {
   background: #17312b;
   border-top: 4px solid var(--gold);
@@ -619,7 +577,7 @@ body {
   .intro-grid h2 { font-size: clamp(2.2rem, 5vw, 3.5rem); }
   .branch-grid, .photo-grid { grid-template-columns: 1fr 1fr; }
   .branch-card:last-child, .photo-grid article:last-child { grid-column: 1 / -1; }
-  .curriculum-grid, .contact-grid { grid-template-columns: 1fr; }
+  .curriculum-grid { grid-template-columns: 1fr; }
   .curriculum-figure img { max-height: 620px; }
   .experience-grid { grid-template-columns: 1fr 1fr; }
   .forest-day-card { grid-column: 1 / -1; }

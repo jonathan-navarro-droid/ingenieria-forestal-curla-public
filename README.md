@@ -1,6 +1,6 @@
-# Ingeniería Forestal CURLA
+# Asociación de Ingeniería Forestal CURLA
 
-Sitio informativo basado en HTML5 para la carrera de Ingeniería Forestal.
+Sitio informativo basado en HTML5 para la Asociación de Ingeniería Forestal CURLA.
 
 ## Recursos integrados
 
@@ -17,7 +17,6 @@ El flujograma corresponde al documento publicado en CURLA en 2018; el propio gr�
 - Navegación adaptable con menú para pantallas pequeñas.
 - Secciones desplegables con los campos y ejes de formación descritos por la UNAH.
 - Vista ampliada de las fotografías publicadas.
-- El formulario de contacto es demostrativo y no transmite datos; las consultas deben dirigirse al portal institucional.
 
 ## Editar y publicar cambios
 
