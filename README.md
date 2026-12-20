@@ -8,7 +8,7 @@ Sitio informativo basado en HTML5 para la Asociación de Ingeniería Forestal CU
 - Plan de estudios oficial en `assets/Plan-de-estudios-Forestal.pdf`.
 - Flujograma de alta resolución en `assets/flujograma/flujograma-asociacion.svg`, con el PDF oficial disponible para descargar.
 - Fotografías de prácticas, recorridos y actividades académicas en `assets/experiencias/`.
-- Fotografías locales en `assets/galeria/` y `assets/experiencias/`.
+- Fotografías locales de prácticas y grupos estudiantiles en `assets/galeria/` y `assets/experiencias/`.
 - Información de la carrera basada en el [portal oficial de Ingeniería Forestal de CURLA](https://curla.unah.edu.hn/oferta-academica/ingenierias/ingenieria-forestal/).
 
 El flujograma corresponde al documento publicado en CURLA en 2018; el propio gráfico indica revisión en marzo de 2015. Puede abrirse y descargarse desde la sección Plan de estudios.
