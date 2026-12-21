@@ -22,6 +22,7 @@
 .preview-page { background: var(--preview-paper); color: #24352b; }
 .preview-page a:focus-visible, .preview-page button:focus-visible, .preview-page summary:focus-visible,
 .preview-page input:focus-visible, .preview-page select:focus-visible { outline-color: #D4A843; }
+.preview-page .drive-banner small { color: var(--forest); }
 .preview-ribbon {
   position: relative;
   z-index: 25;

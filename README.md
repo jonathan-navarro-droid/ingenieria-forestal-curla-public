@@ -12,6 +12,10 @@ Sitio académico e informativo de la carrera de Ingeniería Forestal de CURLA, U
 
 Los datos de proyectos, eventos e indicadores se publican únicamente cuando cuentan con información verificable. Las fechas, ubicaciones y autorías pendientes de confirmar se identifican en el sitio.
 
+## Repositorio compartido
+
+Accede a los documentos e imágenes disponibles en [Google Drive](https://drive.google.com/drive/folders/1L-0xjFnogaB7v-O6xennfs9e6Vh3fuHN?usp=drive_link). El acceso depende de los permisos de tu cuenta.
+
 ## Archivos principales
 
 - `index.html`: estructura, contenido y navegación.
