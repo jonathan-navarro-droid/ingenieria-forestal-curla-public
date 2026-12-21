@@ -32,7 +32,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir site
-          cp index.html styles.css script.js emblema-carrera.svg favicon.svg site/
+          cp index.html styles.css site.css site.js preview.html emblema-carrera.svg favicon.svg site/
           cp -R assets site/
 
       - name: Upload Pages artifact
