@@ -86,10 +86,10 @@
           <div>
             <p class="preview-kicker">Plan de estudios</p>
             <h3>Flujograma y documento curricular</h3>
-            <p>Consulta los materiales existentes. Las descripciones por asignatura, requisitos y relaciones entre materias se añadirán después de cotejarlos con documentación institucional.</p>
+            <p>Consulta la síntesis informativa del plan de estudios de 2024 y el flujograma de 2019. La vigencia y los requisitos deben confirmarse con la documentación institucional.</p>
             <div class="curriculum-links">
-              <button type="button" data-document-viewer="assets/flujograma/ingenieria-forestal.svg" data-document-title="Flujograma de la carrera">Abrir flujograma <span aria-hidden="true">↗</span></button>
-              <button type="button" data-document-viewer="assets/Plan-de-estudios-Forestal.pdf" data-document-title="Plan de estudios de Ingeniería Forestal">Abrir PDF del plan <span aria-hidden="true">↗</span></button>
+              <button type="button" data-document-viewer="assets/1-Flujograma de la Carrera de Ingenieria Forestal 2019.pdf" data-document-title="Flujograma de la carrera 2019">Abrir flujograma <span aria-hidden="true">↗</span></button>
+              <button type="button" data-document-viewer="assets/CURLA-Ingenieria-Forestal-2024.pdf" data-document-title="Plan de estudios de Ingeniería Forestal 2024">Abrir PDF del plan <span aria-hidden="true">↗</span></button>
             </div>
           </div>
           <p class="curriculum-note">Los datos específicos de asignaturas y prerrequisitos requieren verificación con el plan oficial vigente.</p>
@@ -262,7 +262,7 @@
       <div class="container">
         <div class="preview-heading">
           <div><p class="preview-kicker">Recursos con acceso responsable</p><h2>Biblioteca forestal digital</h2></div>
-          <p>Busca dentro del material que ya está disponible. Cada categoría puede crecer cuando se autoricen sus documentos.</p>
+          <p>Busca por título o código de asignatura. Los códigos indican una relación temática con el plan, no la procedencia oficial del material.</p>
         </div>
         <a class="drive-banner" href="https://drive.google.com/drive/folders/1L-0xjFnogaB7v-O6xennfs9e6Vh3fuHN?usp=drive_link" target="_blank" rel="noopener noreferrer">
           <span class="drive-icon" aria-hidden="true">G</span>
@@ -272,21 +272,53 @@
         <label class="library-search"><span aria-hidden="true">⌕</span><span class="visually-hidden">Buscar en la biblioteca</span><input id="library-search" type="search" placeholder="Buscar por título o categoría…" autocomplete="off"><kbd>/</kbd></label>
         <div class="library-layout">
           <aside class="library-categories" aria-label="Categorías de biblioteca">
-            <button type="button" class="library-category is-selected" data-library-category="all" aria-pressed="true">Todas las categorías <span>03</span></button>
+            <button type="button" class="library-category is-selected" data-library-category="all" aria-pressed="true">Todas las categorías <span>12</span></button>
             <button type="button" class="library-category" data-library-category="silvicultura" aria-pressed="false">Silvicultura</button>
             <button type="button" class="library-category" data-library-category="manejo" aria-pressed="false">Manejo forestal</button>
-            <button type="button" class="library-category" data-library-category="hidrologia" aria-pressed="false">Hidrología</button>
             <button type="button" class="library-category" data-library-category="investigacion" aria-pressed="false">Investigación</button>
             <button type="button" class="library-category" data-library-category="legislacion" aria-pressed="false">Legislación</button>
             <button type="button" class="library-category" data-library-category="curricular" aria-pressed="false">Material curricular</button>
             <button type="button" class="library-category" data-library-category="extra" aria-pressed="false">Extra</button>
+            <button type="button" class="library-category" data-library-category="MA-210" aria-pressed="false">MA-210 · Dasometría</button>
+            <button type="button" class="library-category" data-library-category="MA-311" aria-pressed="false">MA-311 · Fotointerpretación</button>
+            <button type="button" class="library-category" data-library-category="MA-421" aria-pressed="false">MA-421 · Aprovechamiento forestal</button>
+            <button type="button" class="library-category" data-library-category="MA-432" aria-pressed="false">MA-432 · Políticas y legislación</button>
+            <button type="button" class="library-category" data-library-category="MA-546" aria-pressed="false">MA-546 · Ordenación de bosques</button>
+            <button type="button" class="library-category" data-library-category="ID-312" aria-pressed="false">ID-312 · Propiedades de la madera</button>
           </aside>
           <div class="library-results" id="library-results" aria-live="polite">
             <article class="resource-card" data-category="curricular" data-search="plan de estudios carrera ingeniería forestal oficial">
-              <span class="resource-type">PDF · OFICIAL</span><div><h3>Plan de estudios de Ingeniería Forestal</h3><p>Documento curricular disponible en el repositorio del sitio.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/Plan-de-estudios-Forestal.pdf" data-document-title="Plan de estudios de Ingeniería Forestal">Abrir documento <span aria-hidden="true">↗</span></button>
+              <span class="resource-type">PDF · 2024</span><div><h3>Plan de estudios de Ingeniería Forestal</h3><p>Síntesis informativa de 2024; verifica su vigencia en Secretaría General.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/CURLA-Ingenieria-Forestal-2024.pdf" data-document-title="Plan de estudios de Ingeniería Forestal 2024">Abrir documento <span aria-hidden="true">↗</span></button>
             </article>
             <article class="resource-card" data-category="curricular" data-search="flujograma curricular carrera forestal oficial">
-              <span class="resource-type">SVG · OFICIAL</span><div><h3>Flujograma de la carrera</h3><p>Versión de alta resolución que ya utiliza el sitio.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/flujograma/ingenieria-forestal.svg" data-document-title="Flujograma de la carrera">Abrir documento <span aria-hidden="true">↗</span></button>
+              <span class="resource-type">PDF · 2019</span><div><h3>Flujograma de la carrera</h3><p>Flujograma de 2019; verifica su vigencia institucional.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/1-Flujograma de la Carrera de Ingenieria Forestal 2019.pdf" data-document-title="Flujograma de la carrera 2019">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="manejo MA-210" data-search="MA-210 dasometría apuntes guía actividades prácticas">
+              <span class="resource-type">PDF · MA-210</span><div><h3>Dasometría: apuntes y guía de actividades prácticas</h3><p>Material relacionado con Dasometría.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/001DASOMETRIA_Apuntes_de_Clase_y_Guia_de_Acs.pdf" data-document-title="Dasometría: apuntes y guía de actividades prácticas">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="manejo MA-210" data-search="MA-210 libro apuntes dasometría medición forestal">
+              <span class="resource-type">PDF · MA-210</span><div><h3>Libro de apuntes de Dasometría</h3><p>Material relacionado con Dasometría.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/1 LIBRO APUNTES DE DASOMETRIA.pdf" data-document-title="Libro de apuntes de Dasometría">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="investigacion MA-311" data-search="MA-311 google earth engine GEE teledetección fotointerpretación">
+              <span class="resource-type">PDF · MA-311</span><div><h3>Cómo GEE sin fallar en el intento</h3><p>Material complementario sobre Google Earth Engine, relacionado con Fotointerpretación.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/Como GEE sin fallar en el intento.pdf" data-document-title="Cómo GEE sin fallar en el intento">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="manejo MA-421" data-search="MA-421 guía administración planes aprovechamiento bosques pino">
+              <span class="resource-type">PDF · MA-421</span><div><h3>Guía de administración de planes de aprovechamiento en bosques de pino</h3><p>Material relacionado con Aprovechamiento Forestal.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/GUIA-DE-ADMINISTRACION-DE-PLANES-DE-APROVECHAMIENTO-EN-BOSQUES-DE-PINO_compressed.pdf" data-document-title="Guía de administración de planes de aprovechamiento">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="legislacion MA-432" data-search="MA-432 ley general ambiente legislación ambiental">
+              <span class="resource-type">PDF · MA-432</span><div><h3>Ley General del Ambiente: artículos seleccionados</h3><p>Extractos relacionados con políticas y legislación; consulta la normativa vigente.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/Ley del ambiente.pdf" data-document-title="Ley General del Ambiente: artículos seleccionados">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="legislacion MA-432" data-search="MA-432 ley forestal decreto 98-2007 áreas protegidas vida silvestre">
+              <span class="resource-type">PDF · MA-432</span><div><h3>Ley Forestal, Áreas Protegidas y Vida Silvestre</h3><p>Decreto 98-2007; consulta su versión vigente y reformas.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/Ley forestal 98-2007.pdf" data-document-title="Ley Forestal, decreto 98-2007">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="legislacion MA-432" data-search="MA-432 reglamento ley forestal honduras acuerdo 031-2010">
+              <span class="resource-type">PDF · MA-432</span><div><h3>Reglamento General de la Ley Forestal</h3><p>Acuerdo 031-2010; consulta su versión vigente y reformas.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/Reglamento_Forestal_honduras.pdf" data-document-title="Reglamento General de la Ley Forestal">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="manejo MA-546" data-search="MA-546 lineamientos normas manejo forestal ordenación bosques ICF">
+              <span class="resource-type">PDF · MA-546</span><div><h3>Lineamientos y normas para un mejor manejo forestal</h3><p>Manual relacionado con Ordenación de Bosques; verifica la vigencia de sus normas.</p></div><button type="button" class="resource-viewer" data-document-viewer="Lineamientos y normas para un mejor manejo forestal._compressed.pdf" data-document-title="Lineamientos y normas para un mejor manejo forestal">Abrir documento <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="resource-card" data-category="investigacion ID-312" data-search="ID-312 propiedades físicas mecánicas madera especies bosque latifoliado fichas">
+              <span class="resource-type">ZIP · ID-312</span><div><h3>Propiedades físicas y mecánicas de especies del bosque latifoliado</h3><p>Archivo ZIP con fichas en formato DOC, relacionado con Propiedades Físico-Mecánicas de la Madera.</p></div><a href="assets/Propiedades_físicas_y_mecánicas_especies_bosque_latifoliado.zip" download>Descargar archivo <span aria-hidden="true">↓</span></a>
             </article>
             <article class="resource-card" data-category="extra" data-search="extra tiktok red social carrera ingenieria forestal curla">
               <span class="resource-type">RED SOCIAL</span><div><h3>TikTok de Ingeniería Forestal CURLA</h3><p>Cuenta de la carrera compartida para esta propuesta.</p></div><a href="https://www.tiktok.com/@ing.forestalcurla?_r=1&amp;_t=ZS-9CQ2U83P2H7" target="_blank" rel="noopener noreferrer">Visitar TikTok <span aria-hidden="true">↗</span></a>
@@ -379,6 +411,7 @@
   <dialog class="document-viewer" id="document-viewer" aria-labelledby="document-viewer-title">
     <div class="document-viewer-header">
       <h2 id="document-viewer-title">Documento</h2>
+      <a id="document-viewer-link" target="_blank" rel="noopener noreferrer">Abrir en otra pestaña ↗</a>
       <form method="dialog"><button class="lightbox-close" aria-label="Cerrar visor de documento">Cerrar ×</button></form>
     </div>
     <iframe id="document-viewer-frame" title="Vista previa del documento" src=""></iframe>
