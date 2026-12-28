@@ -93,6 +93,27 @@ lightbox.addEventListener("click", (event) => {
   if (event.target === lightbox) lightbox.close();
 });
 
+const documentViewer = document.querySelector("#document-viewer");
+const documentViewerFrame = document.querySelector("#document-viewer-frame");
+const documentViewerTitle = document.querySelector("#document-viewer-title");
+
+document.querySelectorAll("[data-document-viewer]").forEach((button) => {
+  button.addEventListener("click", () => {
+    documentViewerTitle.textContent = button.dataset.documentTitle;
+    documentViewerFrame.title = `Vista previa de ${button.dataset.documentTitle}`;
+    documentViewerFrame.src = button.dataset.documentViewer;
+    documentViewer.showModal();
+  });
+});
+
+documentViewer.addEventListener("close", () => {
+  documentViewerFrame.src = "";
+});
+
+documentViewer.addEventListener("click", (event) => {
+  if (event.target === documentViewer) documentViewer.close();
+});
+
 const calculators = {
   basal(form) {
     const diameter = Number(form.elements.diameter.value) / 100;

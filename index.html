@@ -88,8 +88,8 @@
             <h3>Flujograma y documento curricular</h3>
             <p>Consulta los materiales existentes. Las descripciones por asignatura, requisitos y relaciones entre materias se añadirán después de cotejarlos con documentación institucional.</p>
             <div class="curriculum-links">
-              <a href="assets/flujograma/ingenieria-forestal.svg" target="_blank" rel="noopener noreferrer">Abrir flujograma <span aria-hidden="true">↗</span></a>
-              <a href="assets/Plan-de-estudios-Forestal.pdf" target="_blank" rel="noopener noreferrer">Abrir PDF del plan <span aria-hidden="true">↗</span></a>
+              <button type="button" data-document-viewer="assets/flujograma/ingenieria-forestal.svg" data-document-title="Flujograma de la carrera">Abrir flujograma <span aria-hidden="true">↗</span></button>
+              <button type="button" data-document-viewer="assets/Plan-de-estudios-Forestal.pdf" data-document-title="Plan de estudios de Ingeniería Forestal">Abrir PDF del plan <span aria-hidden="true">↗</span></button>
             </div>
           </div>
           <p class="curriculum-note">Los datos específicos de asignaturas y prerrequisitos requieren verificación con el plan oficial vigente.</p>
@@ -283,10 +283,10 @@
           </aside>
           <div class="library-results" id="library-results" aria-live="polite">
             <article class="resource-card" data-category="curricular" data-search="plan de estudios carrera ingeniería forestal oficial">
-              <span class="resource-type">PDF · OFICIAL</span><div><h3>Plan de estudios de Ingeniería Forestal</h3><p>Documento curricular disponible en el repositorio del sitio.</p></div><a href="assets/Plan-de-estudios-Forestal.pdf" target="_blank" rel="noopener noreferrer">Abrir documento <span aria-hidden="true">↗</span></a>
+              <span class="resource-type">PDF · OFICIAL</span><div><h3>Plan de estudios de Ingeniería Forestal</h3><p>Documento curricular disponible en el repositorio del sitio.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/Plan-de-estudios-Forestal.pdf" data-document-title="Plan de estudios de Ingeniería Forestal">Abrir documento <span aria-hidden="true">↗</span></button>
             </article>
             <article class="resource-card" data-category="curricular" data-search="flujograma curricular carrera forestal oficial">
-              <span class="resource-type">SVG · OFICIAL</span><div><h3>Flujograma de la carrera</h3><p>Versión de alta resolución que ya utiliza el sitio.</p></div><a href="assets/flujograma/ingenieria-forestal.svg" target="_blank" rel="noopener noreferrer">Abrir documento <span aria-hidden="true">↗</span></a>
+              <span class="resource-type">SVG · OFICIAL</span><div><h3>Flujograma de la carrera</h3><p>Versión de alta resolución que ya utiliza el sitio.</p></div><button type="button" class="resource-viewer" data-document-viewer="assets/flujograma/ingenieria-forestal.svg" data-document-title="Flujograma de la carrera">Abrir documento <span aria-hidden="true">↗</span></button>
             </article>
             <article class="resource-card" data-category="extra" data-search="extra tiktok red social carrera ingenieria forestal curla">
               <span class="resource-type">RED SOCIAL</span><div><h3>TikTok de Ingeniería Forestal CURLA</h3><p>Cuenta de la carrera compartida para esta propuesta.</p></div><a href="https://www.tiktok.com/@ing.forestalcurla?_r=1&amp;_t=ZS-9CQ2U83P2H7" target="_blank" rel="noopener noreferrer">Visitar TikTok <span aria-hidden="true">↗</span></a>
@@ -375,6 +375,14 @@
       <div class="footer-bottom"><p>Ingeniería Forestal · CURLA, UNAH</p><a href="#inicio">Volver al inicio ↑</a></div>
     </div>
   </footer>
+
+  <dialog class="document-viewer" id="document-viewer" aria-labelledby="document-viewer-title">
+    <div class="document-viewer-header">
+      <h2 id="document-viewer-title">Documento</h2>
+      <form method="dialog"><button class="lightbox-close" aria-label="Cerrar visor de documento">Cerrar ×</button></form>
+    </div>
+    <iframe id="document-viewer-frame" title="Vista previa del documento" src=""></iframe>
+  </dialog>
 
   <dialog class="preview-lightbox" id="preview-lightbox" aria-label="Experiencia ampliada">
     <form method="dialog"><button class="lightbox-close" aria-label="Cerrar fotografía">Cerrar ×</button></form>

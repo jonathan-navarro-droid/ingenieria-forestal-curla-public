@@ -207,8 +207,9 @@
 .resource-type { padding: 8px 9px; border-radius: 5px; background: #edf3e9; color: #496644; font-size: .65rem; font-weight: 900; text-align: center; }
 .resource-card h3 { margin: 0 0 3px; color: #223b2e; font-size: .95rem; }
 .resource-card p { margin: 0; color: #758077; font-size: .78rem; }
-.resource-card > a, .quiet-link { color: #315a3d; font-size: .79rem; font-weight: 850; text-decoration: none; white-space: nowrap; }
-.resource-card > a:hover, .quiet-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.resource-card > a, .resource-card > .resource-viewer, .quiet-link { color: #315a3d; font-size: .79rem; font-weight: 850; text-decoration: none; white-space: nowrap; }
+.resource-card > a:hover, .resource-card > .resource-viewer:hover, .quiet-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.resource-card > .resource-viewer { padding: 0; border: 0; background: transparent; text-align: left; }
 .library-empty { display: grid; min-height: 238px; align-content: center; justify-items: center; padding: 24px; color: #7b897f; text-align: center; }
 .library-empty[hidden] { display: none; }
 .library-empty > span { color: #99ad8e; font-size: 2rem; }
@@ -234,8 +235,8 @@
 .career-curriculum .preview-kicker { margin-bottom: 5px; }
 .career-curriculum > div > p:not(.preview-kicker) { margin: 0; color: #536258; font-size: .83rem; }
 .curriculum-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
-.curriculum-links a { padding: 9px 12px; border: 1px solid #436850; border-radius: 5px; color: #12372A; font-size: .78rem; font-weight: 850; text-decoration: none; }
-.curriculum-links a:hover { background: #436850; color: #fff; }
+.curriculum-links button { padding: 9px 12px; border: 1px solid #436850; border-radius: 5px; background: transparent; color: #12372A; font-size: .78rem; font-weight: 850; text-decoration: none; }
+.curriculum-links button:hover { background: #436850; color: #fff; }
 .curriculum-note { margin: 0; padding: 15px; border-left: 3px solid #D4A843; background: rgba(255,255,255,.65); color: #48584d; font-size: .8rem; }
 
 .project-section { background: #12372A; }
@@ -322,6 +323,11 @@
 .lightbox-close { padding: 8px 12px; border: 1px solid #dce3d8; border-radius: 5px; background: white; color: #294335; }
 .preview-lightbox img { width: auto; max-width: 100%; max-height: 78vh; margin: 10px auto 0; object-fit: contain; }
 .preview-lightbox p { margin: 9px 0 0; color: #68766d; text-align: center; font-size: .82rem; }
+.document-viewer { width: min(1100px, calc(100% - 32px)); height: min(820px, calc(100% - 32px)); max-width: none; max-height: none; padding: 12px; border: 1px solid #dbe3d6; border-radius: 12px; background: #fbfcf8; }
+.document-viewer::backdrop { background: rgba(10, 25, 18, .88); }
+.document-viewer-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 10px; }
+.document-viewer-header h2 { margin: 0; color: #223b2e; font-size: 1rem; }
+.document-viewer iframe { width: 100%; height: calc(100% - 46px); border: 1px solid #dde4d8; border-radius: 6px; background: #edf0e9; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
 
 @media (max-width: 1000px) {
@@ -372,7 +378,7 @@
   .library-category { flex: 0 0 auto; border: 1px solid #e4e9e0; }
   .library-category span { display: none; }
   .resource-card { grid-template-columns: 82px minmax(0, 1fr); gap: 10px; padding: 15px; }
-  .resource-card > a { grid-column: 2; }
+  .resource-card > a, .resource-card > .resource-viewer { grid-column: 2; }
   .converter-card { grid-template-columns: 1fr 1fr; }
   .converter-card > div, .converter-card output { grid-column: 1 / -1; }
   .gis-links { grid-template-columns: 1fr; }
