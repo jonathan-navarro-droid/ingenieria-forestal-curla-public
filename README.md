@@ -6,7 +6,7 @@ Sitio académico e informativo de la carrera de Ingeniería Forestal de CURLA, U
 
 - Perfil profesional, áreas de aplicación y plan de estudios con enlaces al PDF y al flujograma.
 - Experiencias forestales con filtros por categoría, fotografías y videos.
-- Biblioteca de documentos autorizados con búsqueda por título y categoría.
+- Biblioteca de documentos autorizados con búsqueda por título y categoría, y vista previa del plan de estudios y el flujograma.
 - Calculadoras orientativas de área basal, volumen, pendiente y densidad.
 - Enlaces institucionales, redes sociales y ubicación.
 
