@@ -47,7 +47,7 @@ const filterLibrary = () => {
   const query = librarySearch.value.trim().toLocaleLowerCase("es");
   let visible = 0;
   libraryCards.forEach((card) => {
-    const categoryMatches = selectedLibraryCategory === "all" || card.dataset.category === selectedLibraryCategory;
+    const categoryMatches = selectedLibraryCategory === "all" || card.dataset.category.split(" ").includes(selectedLibraryCategory);
     const queryMatches = !query || `${card.dataset.search} ${card.textContent}`.toLocaleLowerCase("es").includes(query);
     const show = categoryMatches && queryMatches;
     card.hidden = !show;
@@ -96,18 +96,21 @@ lightbox.addEventListener("click", (event) => {
 const documentViewer = document.querySelector("#document-viewer");
 const documentViewerFrame = document.querySelector("#document-viewer-frame");
 const documentViewerTitle = document.querySelector("#document-viewer-title");
+const documentViewerLink = document.querySelector("#document-viewer-link");
 
 document.querySelectorAll("[data-document-viewer]").forEach((button) => {
   button.addEventListener("click", () => {
     documentViewerTitle.textContent = button.dataset.documentTitle;
     documentViewerFrame.title = `Vista previa de ${button.dataset.documentTitle}`;
     documentViewerFrame.src = button.dataset.documentViewer;
+    documentViewerLink.href = button.dataset.documentViewer;
     documentViewer.showModal();
   });
 });
 
 documentViewer.addEventListener("close", () => {
   documentViewerFrame.src = "";
+  documentViewerLink.removeAttribute("href");
 });
 
 documentViewer.addEventListener("click", (event) => {
