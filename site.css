@@ -286,6 +286,19 @@
 .converter-card > div > p:last-child, .gis-links > div > p:last-child { margin: 5px 0 0; color: #78847b; font-size: .75rem; }
 .converter-card > label { display: grid; gap: 5px; color: #67736a; font-size: .73rem; }
 .converter-card output { grid-column: 2 / -1; min-height: 38px; color: #355a3d; font-size: .87rem; font-weight: 900; }
+.coordinate-card { margin-top: 17px; padding: 22px; border: 1px solid #dfe6d9; border-radius: 12px; background: white; }
+.coordinate-card h3 { margin: 0; color: #223c2d; font-size: 1.12rem; }
+.coordinate-card label { display: grid; gap: 5px; color: #536258; font-size: .8rem; }
+.coordinate-card input, .coordinate-card select { width: 100%; min-width: 0; min-height: 42px; padding: 8px 10px; border: 1px solid #dfe5dc; border-radius: 6px; background: #fbfcf9; color: #23382c; }
+.coordinate-format { max-width: 360px; }
+.coordinate-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 16px 0 0; padding: 0; border: 0; }
+.coordinate-fields[hidden] { display: none; }
+.coordinate-fields legend { margin-bottom: 8px; color: #223c2d; font-size: .83rem; font-weight: 800; }
+.coordinate-fields p { grid-column: 1 / -1; margin: 0; color: #536258; font-size: .78rem; }
+.coordinate-fields .coordinate-group-title { color: #223c2d; font-weight: 800; }
+.coordinate-dms-row { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.coordinate-result { white-space: pre-line; line-height: 1.65; }
+.coordinate-note { margin: 12px 0 0; color: #536258; font-size: .78rem; }
 .gis-links { display: grid; grid-template-columns: 1.4fr 1fr 1fr; align-items: center; gap: 16px; margin-top: 17px; padding: 20px 22px; border-radius: 12px; background: #e9eee4; }
 .gis-links > a { display: flex; justify-content: space-between; padding: 13px; border: 1px solid #d5dfd1; border-radius: 7px; background: rgba(255,255,255,.7); color: #31523b; font-size: .8rem; font-weight: 850; text-decoration: none; }
 .gis-links > a:hover { background: white; }
@@ -382,6 +395,7 @@
   .resource-card { grid-template-columns: 82px minmax(0, 1fr); gap: 10px; padding: 15px; }
   .resource-card > a, .resource-card > .resource-viewer { grid-column: 2; }
   .converter-card { grid-template-columns: 1fr 1fr; }
+  .coordinate-fields, .coordinate-dms-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .converter-card > div, .converter-card output { grid-column: 1 / -1; }
   .gis-links { grid-template-columns: 1fr; }
   .gis-links > div { grid-column: auto; }
