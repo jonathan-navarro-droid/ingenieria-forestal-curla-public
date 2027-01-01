@@ -11,6 +11,7 @@ Sitio académico e informativo de la carrera de Ingeniería Forestal de CURLA, U
 - Calculadoras orientativas de área basal, volumen, pendiente y densidad.
 - Conversor WGS 84 entre grados decimales, grados/minutos/segundos y UTM, con Proj4js 2.23.1 (licencia MIT en `assets/vendor/proj4/`).
 - Enlaces institucionales, redes sociales y ubicación.
+- Modo oscuro y claro seleccionables desde la navegación.
 
 Los datos de proyectos, eventos e indicadores se publican únicamente cuando cuentan con información verificable. Las fechas, ubicaciones y autorías pendientes de confirmar se identifican en el sitio.
 

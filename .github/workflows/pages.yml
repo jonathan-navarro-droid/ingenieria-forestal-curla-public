@@ -32,7 +32,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir site
-          cp index.html styles.css site.css site.js coordinates.js preview.html emblema-carrera.svg favicon.svg site/
+          cp index.html styles.css site.css dark-preview.css site.js coordinates.js preview.html emblema-carrera.svg favicon.svg site/
           cp "Lineamientos y normas para un mejor manejo forestal._compressed.pdf" site/
           cp -R assets site/
 
