@@ -9,6 +9,7 @@ Sitio académico e informativo de la carrera de Ingeniería Forestal de CURLA, U
 - Biblioteca de documentos autorizados con búsqueda por título y categoría o código de asignatura. Los códigos indican relaciones temáticas, no una asignación oficial de los materiales.
 - Vista previa del plan de estudios informativo de 2024, el flujograma de 2019 y los documentos PDF; el archivo ZIP se descarga.
 - Calculadoras orientativas de área basal, volumen, pendiente y densidad.
+- Conversor WGS 84 entre grados decimales, grados/minutos/segundos y UTM, con Proj4js 2.23.1 (licencia MIT en `assets/vendor/proj4/`).
 - Enlaces institucionales, redes sociales y ubicación.
 
 Los datos de proyectos, eventos e indicadores se publican únicamente cuando cuentan con información verificable. Las fechas, ubicaciones y autorías pendientes de confirmar se identifican en el sitio.
@@ -22,6 +23,7 @@ Accede a los documentos e imágenes disponibles en [Google Drive](https://drive.
 - `index.html`: estructura, contenido y navegación.
 - `styles.css` y `site.css`: estilos generales, identidad visual y adaptación móvil.
 - `site.js`: menú, filtros, búsqueda, galería ampliada y calculadoras.
+- `coordinates.js`: conversor de coordenadas.
 - `assets/`: emblema, documentos, fotografías y videos.
 - `preview.html`: redirige al inicio del sitio.
 

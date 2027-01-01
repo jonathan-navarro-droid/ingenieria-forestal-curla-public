@@ -9,6 +9,8 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="site.css">
+  <script src="assets/vendor/proj4/proj4.js" defer></script>
+  <script src="coordinates.js" defer></script>
   <script src="site.js" defer></script>
 </head>
 <body class="preview-page">
@@ -372,6 +374,49 @@
           <label>Convertir<select id="convert-unit" aria-label="Unidad que se desea convertir"><option value="m-ft">metros → pies</option><option value="ha-ac">hectáreas → acres</option><option value="m3-ft3">metros cúbicos → pies cúbicos</option><option value="cm-in">centímetros → pulgadas</option></select></label>
           <output id="convert-result" aria-live="polite">1 m = 3.28084 pies</output>
         </div>
+        <form class="coordinate-card" id="coordinate-converter">
+          <div class="calculator-title"><span>SIG</span><div><h3>Conversor de coordenadas</h3><p>Grados decimales, grados/minutos/segundos y UTM · WGS 84</p></div></div>
+          <label class="coordinate-format">Formato de entrada
+            <select name="format">
+              <option value="decimal">Grados decimales</option>
+              <option value="dms">Grados, minutos y segundos</option>
+              <option value="utm">UTM</option>
+            </select>
+          </label>
+          <fieldset class="coordinate-fields" data-coordinate-format="decimal">
+            <legend>Coordenadas geográficas</legend>
+            <label>Latitud (°)<input name="latitude" type="number" step="any" min="-90" max="90" placeholder="Ej. 15.78" required></label>
+            <label>Longitud (°)<input name="longitude" type="number" step="any" min="-180" max="180" placeholder="Ej. -86.80" required></label>
+            <p>Usa valores negativos para el sur y el oeste.</p>
+          </fieldset>
+          <fieldset class="coordinate-fields" data-coordinate-format="dms" hidden disabled>
+            <legend>Coordenadas geográficas</legend>
+            <p class="coordinate-group-title">Latitud</p>
+            <div class="coordinate-dms-row">
+              <label>Grados<input name="latDegrees" type="number" min="0" max="90" step="1" required></label>
+              <label>Minutos<input name="latMinutes" type="number" min="0" max="59" step="1" required></label>
+              <label>Segundos<input name="latSeconds" type="number" min="0" max="60" step="any" required></label>
+              <label>Hemisferio<select name="latHemisphere"><option value="N">Norte</option><option value="S">Sur</option></select></label>
+            </div>
+            <p class="coordinate-group-title">Longitud</p>
+            <div class="coordinate-dms-row">
+              <label>Grados<input name="lonDegrees" type="number" min="0" max="180" step="1" required></label>
+              <label>Minutos<input name="lonMinutes" type="number" min="0" max="59" step="1" required></label>
+              <label>Segundos<input name="lonSeconds" type="number" min="0" max="60" step="any" required></label>
+              <label>Hemisferio<select name="lonHemisphere"><option value="W">Oeste</option><option value="E">Este</option></select></label>
+            </div>
+          </fieldset>
+          <fieldset class="coordinate-fields" data-coordinate-format="utm" hidden disabled>
+            <legend>Coordenadas UTM</legend>
+            <label>Zona<input name="zone" type="number" min="1" max="60" step="1" required></label>
+            <label>Hemisferio<select name="utmHemisphere"><option value="N">Norte</option><option value="S">Sur</option></select></label>
+            <label>Este (m)<input name="easting" type="number" min="100000" max="900000" step="any" required></label>
+            <label>Norte (m)<input name="northing" type="number" min="0" max="10000000" step="any" required></label>
+          </fieldset>
+          <button class="calculate-button" type="submit">Convertir coordenadas <span aria-hidden="true">→</span></button>
+          <output class="calc-result coordinate-result" aria-live="polite">Selecciona un formato e ingresa las coordenadas.</output>
+          <p class="coordinate-note">WGS 84. UTM se aplica entre 80° S y 84° N; se elige la zona UTM estándar automáticamente al convertir desde coordenadas geográficas. Resultados orientativos: verifica el sistema de referencia y la zona antes de trabajos de campo.</p>
+        </form>
         <div class="gis-links"><div><p class="preview-kicker">Recursos SIG externos</p><h3>Herramientas de referencia</h3><p>Enlaces al sitio de sus proveedores; no implican respaldo institucional ni instalación automática.</p></div><a href="https://qgis.org/download/" target="_blank" rel="noopener noreferrer">Descargas de QGIS <span aria-hidden="true">↗</span></a><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener noreferrer">OpenStreetMap <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
