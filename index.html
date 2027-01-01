@@ -9,17 +9,19 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="dark-preview.css">
   <script src="assets/vendor/proj4/proj4.js" defer></script>
   <script src="coordinates.js" defer></script>
-  <script src="site.js" defer></script>
+  <script src="site.js?v=dark-preview" defer></script>
 </head>
-<body class="preview-page">
+<body class="preview-page" data-theme="dark">
   <header class="site-header preview-header">
     <nav class="nav container" aria-label="Navegación principal">
       <a class="brand" href="#inicio" aria-label="Ir al inicio de Ingeniería Forestal">
         <img src="assets/emblema-ingenieria-forestal.svg" alt="">
         <span>Ingeniería Forestal<small>CURLA</small></span>
       </a>
+      <button class="theme-toggle" type="button" aria-pressed="true" title="Modo oscuro"><span aria-hidden="true">☾</span><span class="theme-toggle-label">Modo oscuro</span></button>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="preview-menu" aria-label="Abrir menú">
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>

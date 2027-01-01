@@ -1,0 +1,152 @@
+.theme-toggle {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border: 1px solid #79917f;
+  border-radius: 6px;
+  background: transparent;
+  color: #12372a;
+  font-size: .73rem;
+  font-weight: 800;
+}
+
+.preview-page[data-theme="dark"] {
+  color-scheme: dark;
+  --preview-deep: #ebf4eb;
+  --preview-leaf: #bdd9bd;
+  --preview-paper: #101d17;
+  background: #101d17;
+  color: #edf5ed;
+}
+
+.preview-page[data-theme="dark"] .preview-header { background: rgba(15, 30, 22, .97); border-color: #3a5544; }
+.preview-page[data-theme="dark"] .brand > span,
+.preview-page[data-theme="dark"] .preview-header .nav-links a,
+.preview-page[data-theme="dark"] .theme-toggle { color: #edf5ed; }
+.preview-page[data-theme="dark"] .brand small { color: #bfd7bd; }
+.preview-page[data-theme="dark"] .nav-toggle { background: #233a2b; border-color: #708978; }
+.preview-page[data-theme="dark"] .nav-toggle span { background: #edf5ed; }
+.preview-page[data-theme="dark"] .home-updates,
+.preview-page[data-theme="dark"] .library-section,
+.preview-page[data-theme="dark"] .tools-section { background: #15291e; border-color: #3a5544; }
+.preview-page[data-theme="dark"] .career-section { background: #101d17; }
+.preview-page[data-theme="dark"] .preview-experiences { background: #1c3626; }
+.preview-page[data-theme="dark"] .project-section,
+.preview-page[data-theme="dark"] .footprint-section,
+.preview-page[data-theme="dark"] .preview-footer { background: #0c1912; }
+
+.preview-page[data-theme="dark"] .career-profile,
+.preview-page[data-theme="dark"] .career-areas article,
+.preview-page[data-theme="dark"] .career-curriculum,
+.preview-page[data-theme="dark"] .experience-tile,
+.preview-page[data-theme="dark"] .library-results,
+.preview-page[data-theme="dark"] .calculator-card,
+.preview-page[data-theme="dark"] .converter-card,
+.preview-page[data-theme="dark"] .coordinate-card,
+.preview-page[data-theme="dark"] .gis-links,
+.preview-page[data-theme="dark"] .project-empty,
+.preview-page[data-theme="dark"] .drive-banner,
+.preview-page[data-theme="dark"] .document-viewer,
+.preview-page[data-theme="dark"] .preview-lightbox { background: #203529; border-color: #496552; color: #edf5ed; }
+
+.preview-page[data-theme="dark"] .preview-heading h2,
+.preview-page[data-theme="dark"] .preview-heading > p,
+.preview-page[data-theme="dark"] .career-profile h3,
+.preview-page[data-theme="dark"] .career-profile > div > p,
+.preview-page[data-theme="dark"] .career-curriculum h3,
+.preview-page[data-theme="dark"] .career-curriculum > div > p:not(.preview-kicker),
+.preview-page[data-theme="dark"] .career-areas h3,
+.preview-page[data-theme="dark"] .career-areas p,
+.preview-page[data-theme="dark"] .career-facts dt,
+.preview-page[data-theme="dark"] .career-facts dd,
+.preview-page[data-theme="dark"] .tile-content h3,
+.preview-page[data-theme="dark"] .tile-content > p,
+.preview-page[data-theme="dark"] .tile-content dt,
+.preview-page[data-theme="dark"] .tile-content dd,
+.preview-page[data-theme="dark"] .resource-card h3,
+.preview-page[data-theme="dark"] .resource-card p,
+.preview-page[data-theme="dark"] .library-empty,
+.preview-page[data-theme="dark"] .library-empty strong,
+.preview-page[data-theme="dark"] .calculator-title h3,
+.preview-page[data-theme="dark"] .calculator-title p,
+.preview-page[data-theme="dark"] .converter-card h3,
+.preview-page[data-theme="dark"] .converter-card > div > p:last-child,
+.preview-page[data-theme="dark"] .coordinate-card h3,
+.preview-page[data-theme="dark"] .coordinate-card label,
+.preview-page[data-theme="dark"] .coordinate-fields legend,
+.preview-page[data-theme="dark"] .coordinate-fields p,
+.preview-page[data-theme="dark"] .coordinate-note,
+.preview-page[data-theme="dark"] .calculator-card > label,
+.preview-page[data-theme="dark"] .calculator-card > label > span,
+.preview-page[data-theme="dark"] .converter-card > label,
+.preview-page[data-theme="dark"] .formula-details,
+.preview-page[data-theme="dark"] .gis-links h3,
+.preview-page[data-theme="dark"] .gis-links > div > p:last-child,
+.preview-page[data-theme="dark"] .home-updates-row p,
+.preview-page[data-theme="dark"] .home-updates-row > a,
+.preview-page[data-theme="dark"] .section-footnote,
+.preview-page[data-theme="dark"] .drive-banner strong,
+.preview-page[data-theme="dark"] .drive-banner span,
+.preview-page[data-theme="dark"] .document-viewer-header h2,
+.preview-page[data-theme="dark"] .preview-lightbox p { color: #e4eee4; }
+
+.preview-page[data-theme="dark"] .preview-kicker,
+.preview-page[data-theme="dark"] .updates-label,
+.preview-page[data-theme="dark"] .tile-tag,
+.preview-page[data-theme="dark"] .career-areas article > span,
+.preview-page[data-theme="dark"] .drive-banner small,
+.preview-page[data-theme="dark"] .quiet-link,
+.preview-page[data-theme="dark"] .resource-card > a,
+.preview-page[data-theme="dark"] .resource-card > .resource-viewer,
+.preview-page[data-theme="dark"] .formula-details summary,
+.preview-page[data-theme="dark"] .document-viewer-header a,
+.preview-page[data-theme="dark"] .converter-card output { color: #bddfbc; }
+
+.preview-page[data-theme="dark"] .library-search,
+.preview-page[data-theme="dark"] .calculator-card input,
+.preview-page[data-theme="dark"] .converter-card input,
+.preview-page[data-theme="dark"] .converter-card select,
+.preview-page[data-theme="dark"] .coordinate-card input,
+.preview-page[data-theme="dark"] .coordinate-card select { background: #14251b; border-color: #6a8571; color: #f0f7f0; }
+.preview-page[data-theme="dark"] .library-search input { background: transparent; color: #f0f7f0; }
+.preview-page[data-theme="dark"] .library-search input::placeholder { color: #c0d0c1; }
+.preview-page[data-theme="dark"] .drive-banner .drive-icon { color: #12372a; }
+.preview-page[data-theme="dark"] .resource-type,
+.preview-page[data-theme="dark"] .calculator-title > span,
+.preview-page[data-theme="dark"] .calc-result,
+.preview-page[data-theme="dark"] .career-curriculum .curriculum-note { background: #304c38; color: #f0f7f0; }
+.preview-page[data-theme="dark"] .calc-result[data-state="error"] { background: #542f29; color: #fff0e7; }
+.preview-page[data-theme="dark"] .library-category { color: #d7e8d8; }
+.preview-page[data-theme="dark"] .library-category:hover,
+.preview-page[data-theme="dark"] .library-category.is-selected { background: #3b6044; color: #fff; }
+.preview-page[data-theme="dark"] .library-category span { color: #e4eee4; }
+.preview-page[data-theme="dark"] .filter-chip { background: #263d2d; border-color: #78927d; color: #f0f7f0; }
+.preview-page[data-theme="dark"] .filter-chip:hover,
+.preview-page[data-theme="dark"] .filter-chip.is-selected,
+.preview-page[data-theme="dark"] .calculate-button { background: #517a58; border-color: #98bc9c; color: #fff !important; }
+.preview-page[data-theme="dark"] .curriculum-links button,
+.preview-page[data-theme="dark"] .lightbox-close { background: #304c38; border-color: #98bc9c; color: #fff; }
+.preview-page[data-theme="dark"] .gis-links > a { background: #304c38; border-color: #6a8571; color: #f0f7f0; }
+.preview-page[data-theme="dark"] .resource-card + .resource-card,
+.preview-page[data-theme="dark"] .career-facts > div,
+.preview-page[data-theme="dark"] .tile-content dl { border-color: #496552; }
+
+@media (max-width: 900px) {
+  .preview-header .nav { gap: 8px; }
+  .theme-toggle { margin-left: auto; }
+  .preview-page[data-theme="dark"] .nav-links { background: #15291e; border-color: #496552; }
+}
+
+@media (max-width: 1100px) {
+  .theme-toggle { width: 40px; min-height: 40px; padding: 6px; font-size: 1.15rem; }
+  .theme-toggle-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
+}
+
+@media (max-width: 520px) {
+  .preview-header .brand { gap: 7px; }
+  .preview-header .brand img { width: 40px; height: 40px; }
+  .preview-header .brand > span { font-size: .8rem; }
+}

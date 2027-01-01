@@ -1,5 +1,15 @@
 "use strict";
 
+const themeToggle = document.querySelector(".theme-toggle");
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const dark = document.body.dataset.theme !== "dark";
+    document.body.dataset.theme = dark ? "dark" : "light";
+    themeToggle.setAttribute("aria-pressed", String(dark));
+  });
+}
+
 const menuToggle = document.querySelector(".preview-header .nav-toggle");
 const menu = document.querySelector("#preview-menu");
 
